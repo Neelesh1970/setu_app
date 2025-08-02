@@ -358,6 +358,6 @@ export const Icons = {
   dashboard_calendar_new: require("../images/new_dashboard/Calender.png"),
   dashboard_cm : require("../images/new_dashboard/cm.png"),
   dashboard_d_cm : require("../images/new_dashboard/d_cm.jpg"),
-  temple_aarti_ganesha: require("../images/temple_aarti/Ganesh.png"),
+  temple_aarti_ganesha: require("../images/temple_aarti/ganesh.png"),
   home_findJobs: require("../images/new_dashboard/Find_Job.png"),
 };

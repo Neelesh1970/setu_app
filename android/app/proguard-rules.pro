@@ -8,3 +8,7 @@
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
 # Add any project specific keep options here:
+-keep class com.razorpay.** { *; }
+-keep class proguard.annotation.Keep
+-keep class proguard.annotation.KeepClassMembers
+-dontwarn com.razorpay.**

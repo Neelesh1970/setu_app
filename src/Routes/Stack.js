@@ -109,7 +109,6 @@ import {
   CreateAbhaNumber,
 } from "../Screens/Abha";
 import { s, vs } from "react-native-size-matters";
-import { ReportScreen, ViewReportScreen } from "../Screens/Reports";
 import AgricultureNavigator from "../Screens/NewAgriculture/navigation/AgricultureNavigator";
 import TempleAartiScreen from "../Screens/Temple_Aarti/TempleAartiScreen";
 import LiveAartiScreen from "../Screens/Temple_Aarti/LiveAartiscreen";
@@ -142,7 +141,7 @@ import FilterScreen from "../Screens/Matrimony/FilterScreen";
 import ProfileDetailScreen from "../Screens/Matrimony/ProfileDetailScreen";
 import ChatsScreen from "../Screens/Matrimony/ChatScreen";
 import MatriBottomTabs from "../Screens/Matrimony/navigation/MatriBottomTab";
-import { Logs, RegisteredContacts, SosAddContact, SosHome, SosPersonalInformation, SosPlan, SosSettings } from "../Screens/SOS";
+
 
 const Stack = createStackNavigator();
 
@@ -1288,21 +1287,7 @@ export const StackNavigation = ({ navigation }) => {
         }}
       />
 
-      {/* Report screens */}
-      <Stack.Screen
-        name="ReportScreen"
-        component={ReportScreen}
-        options={{
-          headerShown: false,
-        }}
-      />
-      <Stack.Screen
-        name="ViewReportScreen"
-        component={ViewReportScreen}
-        options={{
-          headerShown: false,
-        }}
-      />
+
 
       {/* Temple Aarti Screens */}
       <Stack.Screen
@@ -1636,14 +1621,6 @@ export const StackNavigation = ({ navigation }) => {
       />
 
 
-        {/* SOS Screens */}
-      <Stack.Screen
-        name="SosHome"
-        component={SosHome}
-        options={{
-          headerShown: false,
-        }}
-      />
       <Stack.Screen
         name="RegisteredContacts"
         component={RegisteredContacts}
@@ -1652,36 +1629,8 @@ export const StackNavigation = ({ navigation }) => {
         }}
       />
       <Stack.Screen
-        name="SosPersonalInformation"
-        component={SosPersonalInformation}
-        options={{
-          headerShown: false,
-        }}
-      />
-      <Stack.Screen
         name="Logs"
         component={Logs}
-        options={{
-          headerShown: false,
-        }}
-      />
-      <Stack.Screen
-        name="SosSettings"
-        component={SosSettings}
-        options={{
-          headerShown: false,
-        }}
-      />
-      <Stack.Screen
-        name="SosPlan"
-        component={SosPlan}
-        options={{
-          headerShown: false,
-        }}
-      />
-      <Stack.Screen
-        name="SosAddContact"
-        component={SosAddContact}
         options={{
           headerShown: false,
         }}
